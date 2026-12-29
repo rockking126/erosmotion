@@ -8,8 +8,11 @@
 
 ## 使用手册
 
-- [组装手册](docs/assembly.zh.md)
-- [操作手册](docs/operation.zh.md)
+- [组装手册](docs/assembly.zh.md) · [打印版 PDF](output/pdf/V019_assembly_zh-CN.pdf)
+- [操作手册](docs/operation.zh.md) · [打印版 PDF](output/pdf/V019_operation_zh-CN.pdf)
+- [V0.11 至 V0.13 历史组装手册](archive/manuals/A1_Assembly_Manual_V011-V013.pdf) 仅供旧版比对。
+
+修改中文手册后，可用 Pandoc 和 LibreOffice 运行 `python3 tools/build_manual_pdfs.py` 更新打印版。
 
 ## 当前状态
 

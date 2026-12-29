@@ -1,5 +1,7 @@
 # ErosMotion V0.19 Operation Manual
 
+[Chinese print PDF](../output/pdf/V019_operation_zh-CN.pdf)
+
 [简体中文](operation.zh.md) | English
 
 The current supported procedure is a USB-powered dual-encoder check. Closed-loop motion, AI integration, limits, emergency stop and loaded operation remain unvalidated. Do not test in contact with a person.

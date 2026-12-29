@@ -1,5 +1,7 @@
 # ErosMotion V0.19 Assembly Manual
 
+[Chinese print PDF](../output/pdf/V019_assembly_zh-CN.pdf) · [Historical assembly PDF](../archive/manuals/A1_Assembly_Manual_V011-V013.pdf)
+
 [简体中文](assembly.zh.md) | English
 
 This guide covers unpowered trial assembly. V0.19 supplies the frame, electronics tray and rear cover. Some mechanical parts are older fitting models. Complete fit, load capacity and contact safety remain unverified.
@@ -8,7 +10,7 @@ This guide covers unpowered trial assembly. V0.19 supplies the frame, electronic
 
 - Use the [V0.19 models](../models/v019/). Choose Full for the frame and electronics parts. Check compatibility before using Retrofit on an existing frame.
 - Check the left and right parts in the [reference models](../models/reference/).
-- Reference hardware includes two GBM4108H-type motors, two 150 mm MGN12H rails, 2GT 16T drive pulleys, 20T idlers, 10 mm belts, two MT6701 boards and an MKS ESP32 FOC V2.0.
+- Reference hardware includes two GBM4108H-type motors, two 150 mm MGN12H rails, drive pulleys, idlers, belts, two MT6701 boards and an MKS ESP32 FOC V2.0. The historical routing diagram references 10 mm belts. Check pitch, tooth count and bore against the actual parts.
 - Prepare M5×40 idler bolts and nuts, M3×8 screws, M3 heat-set inserts, M2.5×12 screws, M2.5 nuts and 0.5 mm insulating washers. Verify lengths against actual hole depths.
 
 ## 2. Print and inspect
@@ -19,7 +21,7 @@ Open the 3MF at 100% scale in Bambu Studio. Inspect for warping, cracks, hole al
 
 1. Viewed from the front, the left motor mount uses a 7.78 × 15.56 mm rectangular pattern and the right uses a 15.56 × 15.56 mm square pattern. Left and right reverse when viewed from behind. Check both motor faces and center clearance.
 2. Loosely fit the rails and motors. Check that the sliders move freely by hand. Seat the M5 nuts in the hex pockets and verify thread engagement and underside clearance.
-3. Follow the [belt routing diagram](images/V016_Belt_Route.png) for each side. Keep the teeth facing the pulleys and the return runs free. Align the pulley grooves. The clamps secure only the runs nearest the rails.
+3. Follow the [historical belt routing diagram](images/V016_Belt_Route.png) for each side. Keep the teeth facing the pulleys and the return runs free. Align the pulley grooves. The clamps secure only the runs nearest the rails. Check actual fit with V0.19.
 4. Route the belts loosely and confirm that the clamps can retain both ends before cutting. Move each slider by hand through its travel and check for rubbing, interference and disengagement. Do not run the fitting parts under load.
 
 ## 4. Electronics enclosure

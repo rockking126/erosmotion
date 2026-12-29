@@ -5,3 +5,5 @@
 - `plates/` 保留旧版整盘，其中包括已废弃的电子安装件和机架。
 - 从历史盘提取的选定 STL 位于 `models/reference/`。运行 `python3 tools/extract_reference_meshes.py` 可重新生成。脚本保持原打印朝向并将各件平移至原点。
 - `firmware/` 是早期单电机开环试验程序。编译和运行未经验证，缺少硬件限流。接电前须独立审查。
+
+- `manuals/` 保存 V0.11 至 V0.13 的 A1 组装手册。旧版孔位和电控仓不能直接套用到 V0.19。

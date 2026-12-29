@@ -1,5 +1,7 @@
 # ErosMotion V0.19 操作手册
 
+[中文打印版 PDF](../output/pdf/V019_operation_zh-CN.pdf)
+
 简体中文 | [English](operation.en.md)
 
 当前支持 USB 供电的双编码器检查。闭环运动、AI 接口、限位、急停和带载验证尚未完成。不要在人体接触状态下测试。
@@ -9,6 +11,8 @@
 按 [组装手册](assembly.zh.md) 完成断电检查。断开 VIN 电源及两台电机的三相线，仅在确认主板版本和编码器电压后连接 USB。确认 MT6701 模块处于 I²C 模式，按主板原理图核对插头方向和引脚，勿依赖线色。
 
 ## 2. 接线核对
+
+![V0.19 编码器接线参考](images/V019_MKS_Wiring.png)
 
 参考 [接线图](images/V019_MKS_Wiring.png)。程序按 MKS V2.0 的 M0 使用 SDA GPIO19、SCL GPIO18，M1 使用 SDA GPIO23、SCL GPIO5。两路均使用 3.3 V 和 GND，CS 不连接。先核对模块支持 3.3 V、引脚排列及上拉配置。不同板卡版本可能不同。
 

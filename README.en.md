@@ -10,8 +10,11 @@ The current mechanical iteration is **V0.19**, designed around the MKS ESP32 FOC
 
 ## Manuals
 
-- [Assembly manual](docs/assembly.en.md)
-- [Operation manual](docs/operation.en.md)
+- [Assembly manual](docs/assembly.en.md) · [Chinese print PDF](output/pdf/V019_assembly_zh-CN.pdf)
+- [Operation manual](docs/operation.en.md) · [Chinese print PDF](output/pdf/V019_operation_zh-CN.pdf)
+- [Historical V0.11 to V0.13 assembly PDF](archive/manuals/A1_Assembly_Manual_V011-V013.pdf) is retained for comparison.
+
+To regenerate the Chinese print editions, run `python3 tools/build_manual_pdfs.py` with Pandoc and LibreOffice installed.
 
 V0.19 contains the frame, board tray and rear cover. Some other mechanical parts come from earlier static-fit iterations in `models/reference/`. Their fit with V0.19 and their load capacity remain unverified. The STEP file provides editable geometry. The original parametric V0.19 design script and a fully constrained assembly tree are unavailable.
 
