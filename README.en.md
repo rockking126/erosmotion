@@ -8,6 +8,11 @@ An open-source, 3D-printable stroker motion platform intended for future AI inte
 
 The current mechanical iteration is **V0.19**, designed around the MKS ESP32 FOC V2.0 board. The repository includes printable models, STEP geometry, earlier static-fit parts, wiring references and a dual MT6701 encoder-check sketch.
 
+## Manuals
+
+- [Assembly manual](docs/assembly.en.md)
+- [Operation manual](docs/operation.en.md)
+
 V0.19 contains the frame, board tray and rear cover. Some other mechanical parts come from earlier static-fit iterations in `models/reference/`. Their fit with V0.19 and their load capacity remain unverified. The STEP file provides editable geometry. The original parametric V0.19 design script and a fully constrained assembly tree are unavailable.
 
 The V0.19 sketch only reads encoders. A verified dual-axis closed-loop motion controller and AI integration are not yet available. No load, thermal, fatigue, emergency-stop or body-contact safety validation has been completed.
